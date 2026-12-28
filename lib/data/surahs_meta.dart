@@ -1,0 +1,154 @@
+class SurahMeta {
+  final int number;
+  final String nameAr;
+  final String nameEn;
+  final int verses;
+  final bool isMakki;
+  const SurahMeta(this.number, this.nameAr, this.nameEn, this.verses, this.isMakki);
+}
+
+const List<SurahMeta> kSurahs = [
+  SurahMeta(1, 'الفاتحة', 'Al-Fatihah', 7, true),
+  SurahMeta(2, 'البقرة', 'Al-Baqarah', 286, false),
+  SurahMeta(3, 'آل عمران', 'Aal-E-Imran', 200, false),
+  SurahMeta(4, 'النساء', 'An-Nisa', 176, false),
+  SurahMeta(5, 'المائدة', 'Al-Ma\'idah', 120, false),
+  SurahMeta(6, 'الأنعام', 'Al-An\'am', 165, true),
+  SurahMeta(7, 'الأعراف', 'Al-A\'raf', 206, true),
+  SurahMeta(8, 'الأنفال', 'Al-Anfal', 75, false),
+  SurahMeta(9, 'التوبة', 'At-Tawbah', 129, false),
+  SurahMeta(10, 'يونس', 'Yunus', 109, true),
+  SurahMeta(11, 'هود', 'Hud', 123, true),
+  SurahMeta(12, 'يوسف', 'Yusuf', 111, true),
+  SurahMeta(13, 'الرعد', 'Ar-Ra\'d', 43, false),
+  SurahMeta(14, 'إبراهيم', 'Ibrahim', 52, true),
+  SurahMeta(15, 'الحجر', 'Al-Hijr', 99, true),
+  SurahMeta(16, 'النحل', 'An-Nahl', 128, true),
+  SurahMeta(17, 'الإسراء', 'Al-Isra', 111, true),
+  SurahMeta(18, 'الكهف', 'Al-Kahf', 110, true),
+  SurahMeta(19, 'مريم', 'Maryam', 98, true),
+  SurahMeta(20, 'طه', 'Taha', 135, true),
+  SurahMeta(21, 'الأنبياء', 'Al-Anbiya', 112, true),
+  SurahMeta(22, 'الحج', 'Al-Hajj', 78, false),
+  SurahMeta(23, 'المؤمنون', 'Al-Mu\'minun', 118, true),
+  SurahMeta(24, 'النور', 'An-Nur', 64, false),
+  SurahMeta(25, 'الفرقان', 'Al-Furqan', 77, true),
+  SurahMeta(26, 'الشعراء', 'Ash-Shu\'ara', 227, true),
+  SurahMeta(27, 'النمل', 'An-Naml', 93, true),
+  SurahMeta(28, 'القصص', 'Al-Qasas', 88, true),
+  SurahMeta(29, 'العنكبوت', 'Al-Ankabut', 69, true),
+  SurahMeta(30, 'الروم', 'Ar-Rum', 60, true),
+  SurahMeta(31, 'لقمان', 'Luqman', 34, true),
+  SurahMeta(32, 'السجدة', 'As-Sajdah', 30, true),
+  SurahMeta(33, 'الأحزاب', 'Al-Ahzab', 73, false),
+  SurahMeta(34, 'سبأ', 'Saba', 54, true),
+  SurahMeta(35, 'فاطر', 'Fatir', 45, true),
+  SurahMeta(36, 'يس', 'Ya-Sin', 83, true),
+  SurahMeta(37, 'الصافات', 'As-Saffat', 182, true),
+  SurahMeta(38, 'ص', 'Sad', 88, true),
+  SurahMeta(39, 'الزمر', 'Az-Zumar', 75, true),
+  SurahMeta(40, 'غافر', 'Ghafir', 85, true),
+  SurahMeta(41, 'فصلت', 'Fussilat', 54, true),
+  SurahMeta(42, 'الشورى', 'Ash-Shura', 53, true),
+  SurahMeta(43, 'الزخرف', 'Az-Zukhruf', 89, true),
+  SurahMeta(44, 'الدخان', 'Ad-Dukhan', 59, true),
+  SurahMeta(45, 'الجاثية', 'Al-Jathiyah', 37, true),
+  SurahMeta(46, 'الأحقاف', 'Al-Ahqaf', 35, true),
+  SurahMeta(47, 'محمد', 'Muhammad', 38, false),
+  SurahMeta(48, 'الفتح', 'Al-Fath', 29, false),
+  SurahMeta(49, 'الحجرات', 'Al-Hujurat', 18, false),
+  SurahMeta(50, 'ق', 'Qaf', 45, true),
+  SurahMeta(51, 'الذاريات', 'Adh-Dhariyat', 60, true),
+  SurahMeta(52, 'الطور', 'At-Tur', 49, true),
+  SurahMeta(53, 'النجم', 'An-Najm', 62, true),
+  SurahMeta(54, 'القمر', 'Al-Qamar', 55, true),
+  SurahMeta(55, 'الرحمن', 'Ar-Rahman', 78, false),
+  SurahMeta(56, 'الواقعة', 'Al-Waqi\'ah', 96, true),
+  SurahMeta(57, 'الحديد', 'Al-Hadid', 29, false),
+  SurahMeta(58, 'المجادلة', 'Al-Mujadila', 22, false),
+  SurahMeta(59, 'الحشر', 'Al-Hashr', 24, false),
+  SurahMeta(60, 'الممتحنة', 'Al-Mumtahanah', 13, false),
+  SurahMeta(61, 'الصف', 'As-Saff', 14, false),
+  SurahMeta(62, 'الجمعة', 'Al-Jumu\'ah', 11, false),
+  SurahMeta(63, 'المنافقون', 'Al-Munafiqun', 11, false),
+  SurahMeta(64, 'التغابن', 'At-Taghabun', 18, false),
+  SurahMeta(65, 'الطلاق', 'At-Talaq', 12, false),
+  SurahMeta(66, 'التحريم', 'At-Tahrim', 12, false),
+  SurahMeta(67, 'الملك', 'Al-Mulk', 30, true),
+  SurahMeta(68, 'القلم', 'Al-Qalam', 52, true),
+  SurahMeta(69, 'الحاقة', 'Al-Haqqah', 52, true),
+  SurahMeta(70, 'المعارج', 'Al-Ma\'arij', 44, true),
+  SurahMeta(71, 'نوح', 'Nuh', 28, true),
+  SurahMeta(72, 'الجن', 'Al-Jinn', 28, true),
+  SurahMeta(73, 'المزمل', 'Al-Muzzammil', 20, true),
+  SurahMeta(74, 'المدثر', 'Al-Muddaththir', 56, true),
+  SurahMeta(75, 'القيامة', 'Al-Qiyamah', 40, true),
+  SurahMeta(76, 'الإنسان', 'Al-Insan', 31, false),
+  SurahMeta(77, 'المرسلات', 'Al-Mursalat', 50, true),
+  SurahMeta(78, 'النبأ', 'An-Naba', 40, true),
+  SurahMeta(79, 'النازعات', 'An-Nazi\'at', 46, true),
+  SurahMeta(80, 'عبس', 'Abasa', 42, true),
+  SurahMeta(81, 'التكوير', 'At-Takwir', 29, true),
+  SurahMeta(82, 'الانفطار', 'Al-Infitar', 19, true),
+  SurahMeta(83, 'المطففين', 'Al-Mutaffifin', 36, true),
+  SurahMeta(84, 'الانشقاق', 'Al-Inshiqaq', 25, true),
+  SurahMeta(85, 'البروج', 'Al-Buruj', 22, true),
+  SurahMeta(86, 'الطارق', 'At-Tariq', 17, true),
+  SurahMeta(87, 'الأعلى', 'Al-A\'la', 19, true),
+  SurahMeta(88, 'الغاشية', 'Al-Ghashiyah', 26, true),
+  SurahMeta(89, 'الفجر', 'Al-Fajr', 30, true),
+  SurahMeta(90, 'البلد', 'Al-Balad', 20, true),
+  SurahMeta(91, 'الشمس', 'Ash-Shams', 15, true),
+  SurahMeta(92, 'الليل', 'Al-Layl', 21, true),
+  SurahMeta(93, 'الضحى', 'Ad-Duha', 11, true),
+  SurahMeta(94, 'الشرح', 'Ash-Sharh', 8, true),
+  SurahMeta(95, 'التين', 'At-Tin', 8, true),
+  SurahMeta(96, 'العلق', 'Al-Alaq', 19, true),
+  SurahMeta(97, 'القدر', 'Al-Qadr', 5, true),
+  SurahMeta(98, 'البينة', 'Al-Bayyinah', 8, false),
+  SurahMeta(99, 'الزلزلة', 'Az-Zalzalah', 8, false),
+  SurahMeta(100, 'العاديات', 'Al-Adiyat', 11, true),
+  SurahMeta(101, 'القارعة', 'Al-Qari\'ah', 11, true),
+  SurahMeta(102, 'التكاثر', 'At-Takathur', 8, true),
+  SurahMeta(103, 'العصر', 'Al-Asr', 3, true),
+  SurahMeta(104, 'الهمزة', 'Al-Humazah', 9, true),
+  SurahMeta(105, 'الفيل', 'Al-Fil', 5, true),
+  SurahMeta(106, 'قريش', 'Quraysh', 4, true),
+  SurahMeta(107, 'الماعون', 'Al-Ma\'un', 7, true),
+  SurahMeta(108, 'الكوثر', 'Al-Kawthar', 3, true),
+  SurahMeta(109, 'الكافرون', 'Al-Kafirun', 6, true),
+  SurahMeta(110, 'النصر', 'An-Nasr', 3, false),
+  SurahMeta(111, 'المسد', 'Al-Masad', 5, true),
+  SurahMeta(112, 'الإخلاص', 'Al-Ikhlas', 4, true),
+  SurahMeta(113, 'الفلق', 'Al-Falaq', 5, true),
+  SurahMeta(114, 'الناس', 'An-Nas', 6, true),
+];
+
+class ReciterMeta {
+  final String id;
+  final String nameAr;
+  final String nameEn;
+  const ReciterMeta(this.id, this.nameAr, this.nameEn);
+}
+
+const List<ReciterMeta> kReciters = [
+  ReciterMeta('ar.alafasy', 'مشاري راشد العفاسي', 'Mishary Alafasy'),
+  ReciterMeta('ar.husary', 'محمود خليل الحصري', 'Mahmoud Al-Husary'),
+  ReciterMeta('ar.minshawi', 'محمد صديق المنشاوي', 'Muhammad Al-Minshawi'),
+  ReciterMeta('ar.abdulbasitmurattal', 'عبد الباسط عبد الصمد', 'Abdul Basit'),
+  ReciterMeta('ar.mahermuaiqly', 'ماهر المعيقلي', 'Maher Al Muaiqly'),
+  ReciterMeta('ar.saoodshuraym', 'سعود الشريم', 'Saud Al-Shuraim'),
+];
+
+class TafsirMeta {
+  final String id;
+  final String label;
+  const TafsirMeta(this.id, this.label);
+}
+
+const List<TafsirMeta> kTafsirs = [
+  TafsirMeta('ar.muyassar', 'التفسير الميسر'),
+  TafsirMeta('ar.jalalayn', 'تفسير الجلالين'),
+  TafsirMeta('en.sahih', 'English (Saheeh)'),
+  TafsirMeta('fr.hamidullah', 'Français (Hamidullah)'),
+];
